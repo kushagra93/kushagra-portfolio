@@ -1,5 +1,15 @@
 const caseStudies = [
   {
+    title: "AI-Led Growth Engineering",
+    company: "CoinDCX",
+    period: "2025 - Present",
+    metrics: ["Multi-agent architecture", "AI-powered GTM", "Autonomous growth loops", "10x content velocity"],
+    description:
+      "Building the next evolution of growth at the intersection of crypto and AI. Designed a multi-agent AI trading platform with on-chain screening, risk scoring, and multi-chain execution. Deployed AI-driven content systems that scaled social output 10x while maintaining authentic voice. Pioneering autonomous growth loops where AI handles segmentation, targeting, and engagement end-to-end.",
+    links: [],
+    tags: ["AI Agents", "GTM Engineering", "LLMs", "Growth"],
+  },
+  {
     title: "Okto: 0 to 1 Chain Abstraction",
     company: "CoinDCX",
     period: "2023 - Present",

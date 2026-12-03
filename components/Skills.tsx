@@ -36,6 +36,18 @@ const skillGroups = [
     ],
   },
   {
+    category: "AI & Automation",
+    skills: [
+      "AI Agent Architecture",
+      "LLM-Powered Growth",
+      "Multi-Agent Systems",
+      "AI Content Pipelines",
+      "Autonomous Growth Loops",
+      "AI-Driven Segmentation",
+      "Prompt Engineering",
+    ],
+  },
+  {
     category: "Tools & Analytics",
     skills: [
       "Dune Analytics",

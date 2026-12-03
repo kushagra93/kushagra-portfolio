@@ -13,11 +13,11 @@ export default function Hero() {
           Kushagra Singh
         </h1>
         <p className="text-xl md:text-2xl text-accent-light mb-2 animate-fade-in-up animate-delay-100">
-          Web3 Growth & Product Leader
+          Web3 Growth & Product Leader | AI-Led Growth Engineering
         </p>
         <p className="text-lg text-text-secondary mb-12 animate-fade-in-up animate-delay-200">
           0&rarr;1 Builder &middot; DeFi &middot; Chain Abstraction &middot;
-          Community
+          AI Agents &middot; GTM Engineering
         </p>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12 animate-fade-in-up animate-delay-300">

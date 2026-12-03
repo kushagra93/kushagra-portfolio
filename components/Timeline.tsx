@@ -49,8 +49,8 @@ const milestones = [
   },
   {
     year: "2025",
-    title: "What's Next?",
-    description: "ETH Denver judge. Building GTM engineering at the intersection of crypto, finance, and AI. Looking for the next 0\u21921.",
+    title: "AI-Led Growth Engineering",
+    description: "ETH Denver judge. Building AI multi-agent trading systems and autonomous growth loops. Pioneering GTM engineering where AI handles content, segmentation, and execution at the intersection of crypto and AI. Looking for the next 0\u21921.",
     highlight: true,
   },
 ];

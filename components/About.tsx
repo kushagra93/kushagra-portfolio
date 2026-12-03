@@ -34,6 +34,15 @@ export default function About() {
               and built it into a Top 5 global chain abstraction brand in 6
               months.
             </p>
+            <p>
+              Now I&apos;m pioneering{" "}
+              <span className="text-text-primary font-medium">AI-led growth engineering</span>
+              &mdash; building multi-agent trading systems, deploying LLM-powered
+              growth tools, and designing autonomous acquisition loops where AI
+              does the heavy lifting across content, segmentation, and execution.
+              It&apos;s the next evolution of growth, and I&apos;m building it at
+              the intersection of crypto and AI.
+            </p>
             <p className="text-accent-light font-medium">
               I&apos;m looking for my next 0&rarr;1.
             </p>
